@@ -253,6 +253,8 @@ export const englishMessages = {
   "无法准备已验证的更新。请先退出游戏、等待 MOD 任务结束，再重新检查更新；也可从 ZIP 安装。": "Could not prepare the verified update. Exit the game, wait for mod tasks to finish, and check again. You can also install from a ZIP.",
   "已打开 Decky 更新确认窗口，请确认安装；完成后重新打开插件核对版本。": "Decky's update confirmation is open. Confirm installation, then reopen the plugin and check its version.",
   "插件更新": "Plugin updates",
+  "中英双语版 · 修订 1 · 基于上游 0.3.1。": "Bilingual edition · revision 1 · based on upstream 0.3.1.",
+  "请从 Mikaru0Mystic/DeckyMods-English 手动安装此双语版更新。下方的签名更新器会安装原始上游版本，可能覆盖此双语版。请在 DeckyHub 中关闭来自上游的自动更新。": "Install this bilingual edition’s updates manually from Mikaru0Mystic/DeckyMods-English. The signed updater below installs the original upstream release and can replace this edition. Keep automatic upstream updates off in DeckyHub.",
   "当前版本：": "Current version: ",
   "正在读取…": "Loading…",
   "正在读取更新来源…": "Loading update source…",

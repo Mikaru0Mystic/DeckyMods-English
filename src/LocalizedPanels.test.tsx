@@ -33,11 +33,13 @@ describe("Chinese panels after the startup locale is selected", () => {
     expect(screen.getByRole("button", { name: "取消“Original MOD name”" })).toBeTruthy();
   });
 
-  it("localizes a delayed fixed update error", async () => {
+  it("localizes a delayed fixed update error and the fork updater notice", async () => {
     setUiLanguage("zh");
     mocks.getUpdateStatus.mockRejectedValue(new Error("private transport message"));
     render(<UpdatePanel busy={false} run={run} />);
     expect(await screen.findByRole("alert")).toHaveProperty("textContent", "无法读取更新状态，请重新打开插件后重试。");
+    expect(document.body.textContent).toContain("Mikaru0Mystic/DeckyMods-English");
+    expect(document.body.textContent).toContain("可能覆盖此双语版");
     expect(document.body.textContent).not.toContain("private transport message");
   });
 });

@@ -105,6 +105,8 @@ export function UpdatePanel({ busy, run }: Props) {
   const visibleError = error ?? status?.error;
   return (
     <PanelSection title={t("插件更新")}>
+      <Note>{t("中英双语版 · 修订 1 · 基于上游 0.3.1。")}</Note>
+      <Note>{t("请从 Mikaru0Mystic/DeckyMods-English 手动安装此双语版更新。下方的签名更新器会安装原始上游版本，可能覆盖此双语版。请在 DeckyHub 中关闭来自上游的自动更新。")}</Note>
       <Note>{t("当前版本：")}{status?.current_version ?? t("正在读取…")}</Note>
       <Note>{status?.source_label ?? t("正在读取更新来源…")}</Note>
       {status?.available && <Note>{t("可更新至 ")}{status.latest_version}</Note>}
